@@ -56,7 +56,7 @@ Few changes were made on twint to make it work (found using their issues tab)
 - Scraped tweets using different search types
     - Hashtags,Keywords,Handles,Replies
 - 2018,2019,2020,2021 were the years in which data was scraped.
-- The _since_  and _until_ functionality in Twint initially hasn't worked in the latest version,following few tweaks mentioned in their issues page ([above section](https://github.com/tattle-made/OGBV/wiki/Twitter-Scraper/_edit#tweaks-made-on-twint)),helped  _until_ work fine.
+- The _since_  and _until_ functionality in Twint initially hasn't worked in the latest version,following few tweaks mentioned in their issues page ([above section](https://github.com/tattle-made/OGBV/wiki/Twitter-Scraper#tweaks-made-on-twint)),helped  _until_ work fine.
 - Haven't collected some tweets with certain keywords which scraps many irrelavant tweets.
 - Found few instances where a certain keyword also scraps tweets whose username is same as the given keyword.
 - Replies are scraped to the trolled accounts only.
