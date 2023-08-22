@@ -1,0 +1,15 @@
+## **Uli** is a browser plugin.
+It helps you redact slurs and abusive content and also archive problematic content on your feed.
+This wiki will help you navigate the repository, find general information and learn operational protocol.
+If you're new here and would like to contribute, this is where you get started. 
+Welcome!
+
+***
+
+## Index
+* About Us
+* How to Contribute
+* Internal Communications
+* Site Architecture
+* FAQs
+
