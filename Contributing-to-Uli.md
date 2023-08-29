@@ -4,6 +4,6 @@ We will get back to you shortly, and help you help us!
 
 ***
 
-Take a look at what we’re currently working on [2023 Q3 Planner](https://github.com/orgs/tattle-made/projects/37). To participate in any of our discussions, pose your own comments/questions/feedback or start a new discussion, do post on our [Discussions](https://github.com/tattle-made/Uli/discussions) page. 
+Take a look at what we’re currently working on [here](https://github.com/orgs/tattle-made/projects/37). To participate in any of our discussions, pose your own comments/questions/feedback or start a new discussion, do post on our [Discussions](https://github.com/tattle-made/Uli/discussions) page. 
 
-We suggest you peruse all the relevant topics under the Processes tab, such as Issues, Pull Requests, Internal Communications,[Discussions](https://github.com/tattle-made/Uli/discussions) and FAQs before you reach out with any specific concern. Do leave us your queries in the Discussions page, so others may benefit from that knowledge as well.
+We suggest you peruse all the relevant topics under the Processes tab, such as Issues, Pull Requests, Internal Communications, [Discussions](https://github.com/tattle-made/Uli/discussions) and FAQs before you reach out with any specific concern. Do leave us your queries in the Discussions page, so others may benefit from that knowledge as well.
