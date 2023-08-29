@@ -2,7 +2,7 @@
 # Uli Wiki
 - About us
 - Team
-- Onboarding Guide
+- [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 - Code of Conduct
 
 ## Processes
