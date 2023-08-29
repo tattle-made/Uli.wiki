@@ -8,8 +8,12 @@ Welcome!
 
 ## Index
 * About Us
-* How to Contribute
+* Team
+* Contributing to Uli
 * Internal Communications
-* Site Architecture
+* Code of Conduct
 * FAQs
+* Setup Guide
+
+***
 
