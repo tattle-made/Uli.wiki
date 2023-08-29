@@ -1,0 +1,9 @@
+Hi there! We’re happy to have you be a part of our contributor community. 
+To contribute to our repository, come say hello on our slack channel (to be linked), and let us know what you’re interested in, and how you’d like to contribute to our project.
+We will get back to you shortly, and help you help us!
+
+***
+
+Take a look at what we’re currently working on [2023 Q3 Planner](https://github.com/orgs/tattle-made/projects/37). To participate in any of our discussions, pose your own comments/questions/feedback or start a new discussion, do post on our [Discussions](https://github.com/tattle-made/Uli/discussions)page. 
+
+We suggest you peruse the topics of Issues, Pull Requests, Internal Communications, [Discussions](https://github.com/tattle-made/Uli/discussions)and FAQs before you reach out with any specific concern. Do leave us your queries in the Discussions page, so others may benefit from that knowledge as well.
