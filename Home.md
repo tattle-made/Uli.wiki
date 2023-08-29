@@ -9,7 +9,7 @@ Welcome!
 ## Index
 * About Us
 * Team
-* Contributing to Uli
+* [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 * Internal Communications
 * Code of Conduct
 * FAQs
