@@ -2,19 +2,19 @@ Uli was launched in 2021 as a joint project between The [Centre for Internet and
 
 Our current team consists of:
     
-Project team:
-    Anju George : Qualitative Researcher
-    Denny George : Engineering lead, [denntenna](https://denntenna.github.io/)
-    Siddharth Manohar: Data Governance Researcher
-    Sudeep Duggal : Fullstack engineer
-    Tarunima Prabhakar : Project Manager, [website](https://tarunima.com/),
-    Yash Budhwar : Operations and contracts
-    Yohan Mathew : ML DevOps 
+### Project team:
+*    Anju George : Qualitative Researcher
+*    Denny George : Engineering lead, [denntenna](https://denntenna.github.io/)
+*    Siddharth Manohar: Data Governance Researcher
+*    Sudeep Duggal : Fullstack engineer
+*    Tarunima Prabhakar : Project Manager, [website](https://tarunima.com/),
+*    Yash Budhwar : Operations and contracts
+*    Yohan Mathew : ML DevOps 
 
-Advisors/ Volunteers:
+### Advisors/ Volunteers:
 
-    Ambika Tandon : Overall Project
-    Arnav Arora : Data Science, [@rnav_arora](https://twitter.com/rnav_arora),
-    Cheshta Arora : Researcher
-    Kaustubha Kalidindi : Community Building
-    Mamta Singh : Partnerships
+*     Ambika Tandon : Overall Project
+*     Arnav Arora : Data Science, [@rnav_arora](https://twitter.com/rnav_arora),
+*     Cheshta Arora : Researcher
+*     Kaustubha Kalidindi : Community Building
+*     Mamta Singh : Partnerships
