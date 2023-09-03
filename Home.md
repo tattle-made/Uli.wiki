@@ -1,8 +1,24 @@
 ## **Uli** is a browser plugin.
 It helps you redact slurs and abusive content and also archive problematic content on your feed.
 This wiki will help you navigate the repository, find general information and learn operational protocol.
-If you're new here and would like to contribute, this is where you get started. 
-Welcome!
+
+**Welcome!** 👋🏽 
+
+***
+
+Here's how we recommend you begin:
+
+1️⃣ Read our [About Us](https://github.com/tattle-made/Uli/blob/main/README.md) section to understand our product, its background and our motivations.
+
+2️⃣  Peruse our [Code of Conduct](https://github.com/tattle-made/Uli/blob/main/CODE_OF_CONDUCT.md).
+
+3️⃣  Take a look at what we are currently working on in our [Issues](https://github.com/tattle-made/Uli/issues) section; filter the issues by Label, and click on the relevant **role** label to narrow down on tasks you can work on. Need help doing that? Head over to our FAQ section here.
+
+4️⃣ If you're interested in what you see, reach out to us and let us know you want to contribute!
+
+5️⃣ Join our slack channels for internal communications (we'll send you the link).
+
+6️⃣ Spend some time going through this Wiki to understand how to contribute to this work.
 
 ***
 
