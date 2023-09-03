@@ -1,12 +1,12 @@
 ![Uli Logo](https://uli.tattle.co.in/Uli_Logo.png)
 # Uli Wiki
-- About us
+- [About Us](https://github.com/tattle-made/Uli/blob/main/README.md)
 - [Our Team](https://github.com/tattle-made/Uli/wiki/Our-Team)
 - [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 - Code of Conduct
 
 ## Processes
-- Triaging Issues
+- [Issues and Triaging](https://github.com/tattle-made/Uli/wiki/Issues-and-Triaging)
 - Helping with PRs
 - Helping with QA
 - Contributing Code
