@@ -8,7 +8,7 @@ Welcome!
 
 ## Index
 * About Us
-* Team
+* [Our Team](https://github.com/tattle-made/Uli/wiki/Our-Team)
 * [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 * Internal Communications
 * Code of Conduct
