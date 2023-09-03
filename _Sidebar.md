@@ -1,7 +1,7 @@
 ![Uli Logo](https://uli.tattle.co.in/Uli_Logo.png)
 # Uli Wiki
 - About us
-- Team
+- [Our Team](https://github.com/tattle-made/Uli/wiki/Our-Team)
 - [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 - Code of Conduct
 
