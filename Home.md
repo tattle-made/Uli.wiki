@@ -7,11 +7,11 @@ Welcome!
 ***
 
 ## Index
-* About Us
+* [About Us](https://github.com/tattle-made/Uli/blob/main/README.md)
 * [Our Team](https://github.com/tattle-made/Uli/wiki/Our-Team)
 * [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 * Internal Communications
-* Code of Conduct
+* [Code of Conduct](https://github.com/tattle-made/Uli/blob/main/CODE_OF_CONDUCT.md)
 * FAQs
 * Setup Guide
 
