@@ -3,14 +3,14 @@
 - [About Us](https://github.com/tattle-made/Uli/blob/main/README.md)
 - [Our Team](https://github.com/tattle-made/Uli/wiki/Our-Team)
 - [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
-- Code of Conduct
+- [Code of Conduct](https://github.com/tattle-made/Uli/blob/main/CODE_OF_CONDUCT.md)
 
 ## Processes
 - [Issues and Triaging](https://github.com/tattle-made/Uli/wiki/Issues-and-Triaging)
 - Helping with PRs
 - Helping with QA
 - Contributing Code
-- Join Weekly Meetings
+- [Internal Communications](https://github.com/tattle-made/Uli/wiki/Internal-Communications)
 - Helping with Translations
 - Contributing Annotations
 
