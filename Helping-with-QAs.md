@@ -1,0 +1,1 @@
+Before any major release, the minor and patch versions are released [here](https://github.com/tattle-made/Uli/releases). You can help us by loading the extensions locally and test it. Any bug reports filed at this point will help us ensure that our major releases are robust. 
