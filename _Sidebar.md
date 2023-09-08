@@ -7,7 +7,7 @@
 - [Internal Communications](https://github.com/tattle-made/Uli/wiki/Internal-Communications)
 
 ## Contribution Pathways
-- [Helping as a Developer](https://github.com/tattle-made/Uli/wiki/Contributing-as-a-Developer)
+- [Contributing Code](https://github.com/tattle-made/Uli/wiki/Contributing-as-a-Developer)
 - [Monitoring Issues and Triaging](https://github.com/tattle-made/Uli/wiki/Issues-and-Triaging)
 - [Helping review PRs](https://github.com/tattle-made/Uli/wiki/Helping-with-PRs)
 - [Helping with QA](https://github.com/tattle-made/Uli/wiki/Helping-with-QAs)
