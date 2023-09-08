@@ -12,7 +12,6 @@
 - [Helping review PRs](https://github.com/tattle-made/Uli/wiki/Helping-with-PRs)
 - [Helping with QA](https://github.com/tattle-made/Uli/wiki/Helping-with-QAs)
 - [Helping with Translations](https://github.com/tattle-made/Uli/wiki/Helping-with-Translations)
-- [Contributing Annotations for ML](https://github.com/tattle-made/Uli/wiki/Contributing-annotations-for-ML)
 
 ## Setup Guides
 - Setup Uli on Windows for Chrome
