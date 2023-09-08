@@ -21,6 +21,6 @@
 - Setup Uli on Windows for Firefox for Android
 - Setup Uli on Linux for Chrome
 - Setup Uli on Linux for Chrominum Browsers (Brave, Kiwi etc)
-- Setup Uli on Linux for Firefox
+- [Setup Uli on Linux for Firefox](https://github.com/tattle-made/Uli/wiki/Setup-Uli-on-Linux-for-Firefox)
 - Setup Uli on Linux for Firefox for Android
   
