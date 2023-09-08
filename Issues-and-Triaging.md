@@ -66,5 +66,7 @@ We’ve explained the labels we’ve introduced for the Uli repository below, do
 
  
 ## Triaging
-
-
+If you see any open issues, you can help us by adding missing information on the issue. This could include 
+1. Adding labels
+2. Recreating the problem mentioned in the issue and share more details about it - stack trace, platforms tested etc
+Your goal here would be to provide all information that will help us understand the issue more so we can fix it quicker.
