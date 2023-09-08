@@ -4,15 +4,15 @@
 - [Our Team](https://github.com/tattle-made/Uli/wiki/Our-Team)
 - [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 - [Code of Conduct](https://github.com/tattle-made/Uli/blob/main/CODE_OF_CONDUCT.md)
-
-## Processes
-- [Issues and Triaging](https://github.com/tattle-made/Uli/wiki/Issues-and-Triaging)
-- Helping with PRs
-- Helping with QA
-- Contributing Code
 - [Internal Communications](https://github.com/tattle-made/Uli/wiki/Internal-Communications)
-- Helping with Translations
-- Contributing Annotations
+
+## Contribution Pathways
+- [Helping as a Developer](https://github.com/tattle-made/Uli/wiki/Contributing-as-a-Developer)
+- [Monitoring Issues and Triaging](https://github.com/tattle-made/Uli/wiki/Issues-and-Triaging)
+- [Helping review PRs](https://github.com/tattle-made/Uli/wiki/Helping-with-PRs)
+- [Helping with QA](https://github.com/tattle-made/Uli/wiki/Helping-with-QAs)
+- [Helping with Translations](https://github.com/tattle-made/Uli/wiki/Helping-with-Translations)
+- [Contributing Annotations for ML](https://github.com/tattle-made/Uli/wiki/Contributing-annotations-for-ML)
 
 ## Setup Guides
 - Setup Uli on Windows for Chrome
