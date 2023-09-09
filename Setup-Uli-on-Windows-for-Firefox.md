@@ -46,7 +46,7 @@ DB_FIELD_ENCRYPTION_KEY=very-secure-key
 ```sh
 dos2unix entrypoint.sh
 ```
-3. Next, navigate to the `plugin` folder and include the following code in the `manifest.json` file. Add this entry to the `connect-src` section within the `content_security_policy` in the `manifest.firefox.json` file.
+3. Next, navigate to the `plugin` folder and include the following code in the `manifest.firefox.json` file. Add this entry to the `connect-src` section within the `content_security_policy` in the `manifest.firefox.json` file.
 ```
 http://localhost:3000 ws://localhost
 ```
