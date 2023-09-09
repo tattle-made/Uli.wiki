@@ -62,11 +62,6 @@ Your `content_security_policy` in the `manifest.firefox.json` should now look li
 ```sh
 docker-compose up
 ```
-If you get `ERROR: Unknown database 'uli_dev'`, the database was not successfully created and database migration failed. Manually create the `uli_dev` database by logging into `http://localhost:8080/` using the username and password from `Uli/browser-extension/api-server/db/config/config.js` and execute the following.
-```sh
-docker-compose down -v
-docker-compose up
-```
 You should now see database migration in the logs.
 
 2. Next, we have to start the backend server.
@@ -81,8 +76,7 @@ Now, you have successfully started the development server.
 - replace the front slashes in all the file paths to double back slashes
 3. Now run the following command to begin local plugin development. 
 ```sh
-1. For Chrome : npm run dev:chrome
-2. For Firefox : npm run dev:firefox
+npm run dev:firefox
 ```
 This command will create a `-p` and a `dist` folder
 The `dist` directory should now have the following structure.
@@ -100,7 +94,7 @@ dist/
 ```
 
 ## Load Uli on Firefox
-Once you run the `npm run dev:chrome` command or the `npm run dev:firefox`, a `dist` folder will be created. This folder contains the unreleased extension. Load it in your browser to see the extension in action and develop it further. 
+Once you run the `npm run dev:firefox`, a `dist` folder will be created. This folder contains the unreleased extension. Load it in your browser to see the extension in action and develop it further. 
 
 To load Uli
    * Go to `Setup` by executing `about:debugging` in the address bar (where you enter url's and do your web searches)
@@ -111,5 +105,3 @@ To load Uli
 Uli is all setup on Firefox. 
 
 Try the steps mentioned in [this video](https://www.youtube.com/watch?v=2IBZzbQs6UU) to try Uli out
-
-
