@@ -69,10 +69,11 @@ You should now see database migration in the logs.
 docker exec -it api-server nodemon index.js
 ```
 You can also manually access the `api-server` container within Docker Desktop. Inside the container's terminal, run the command `nodemon index.js` after navigating to the `api-server` in Docker Desktop.
-2. Now, to run the plugin development server, navigate to the `plugin` folder. You'll need to modify the `plugin/package-json` file as described below.
+
+3. Now, to run the plugin development server, navigate to the `browser-extension/plugin` folder. You'll need to modify the `plugin/package.json` file as described below.
 - replace the command `cp` with `copy`
-- replace the front slashes in all the file paths to double back slashes
-3. Now run the following command to begin local plugin development. 
+- replace the front slashes in all the file paths with double back slashes
+4. Now run the following command to begin local plugin development. 
 ```sh
 npm run dev:firefox
 ```
