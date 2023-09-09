@@ -15,7 +15,7 @@
 - [Sponsor Tattle](https://github.com/sponsors/tattle-made)
 
 ## Setup Guides
-- Setup Uli on Windows for Chrome
+- [Setup Uli on Windows for Chrome](https://github.com/tattle-made/Uli/wiki/Setup-Uli-on-Windows-for-Chrome)
 - Setup Uli on Windows for Chrominum Browsers (Brave, Kiwi etc)
 - [Setup Uli on Windows for Firefox](https://github.com/tattle-made/Uli/wiki/Setup-Uli-on-Windows-for-Firefox)
 - [Setup Uli on Windows for Firefox for Android](https://github.com/tattle-made/Uli/wiki/Setup-Uli-on-Windows-for-Firefox-for-Android)
