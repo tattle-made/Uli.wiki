@@ -5,6 +5,7 @@
 - [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 - [Code of Conduct](https://github.com/tattle-made/Uli/blob/main/CODE_OF_CONDUCT.md)
 - [Internal Communications](https://github.com/tattle-made/Uli/wiki/Internal-Communications)
+- [FAQs](https://github.com/tattle-made/Uli/wiki/Frequently-Asked-Questions)
 
 ## Contribution Pathways
 - [Contributing Code](https://github.com/tattle-made/Uli/wiki/Contributing-as-a-Developer)
