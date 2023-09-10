@@ -28,7 +28,7 @@ Here's how we recommend you begin:
 * [Contributing to Uli](https://github.com/tattle-made/Uli/wiki/Contributing-to-Uli)
 * [Internal Communications](https://github.com/tattle-made/Uli/wiki/Internal-Communications)
 * [Code of Conduct](https://github.com/tattle-made/Uli/blob/main/CODE_OF_CONDUCT.md)
-* FAQs
+* [FAQs](https://github.com/tattle-made/Uli/wiki/Frequently-Asked-Questions)
 * Setup Guide
 
 ***
