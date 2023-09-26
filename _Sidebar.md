@@ -26,4 +26,4 @@
 - [Setup Uli on Linux for for Chromium Browsers(Kiwi, Brave etc)](https://github.com/tattle-made/Uli/wiki/Setup-Uli-on-Linux-for-Chromium-Kiwi-Brave)
   
 ## Learning
-- [Learning Guide for Uli's tech](https://github.com/tattle-made/Uli/wiki/%5Bdraft%5D-Learning-Guide)
+- [Learning Guide for Uli's tech](https://github.com/tattle-made/Uli/wiki/Uli-Learning-Guide)
