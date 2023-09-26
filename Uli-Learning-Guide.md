@@ -14,3 +14,6 @@ We use sequelize to work with SQL queries in Javascript. While I find the entire
 
 ## Browser Extension
 Like all of web, browser extensions too are made simply of html, css and javascript files. Though they need to be organized in a certain way thats different from normal websites. It is this convention thats well documented in this [MDN guide](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Anatomy_of_a_WebExtension)
+
+## Docker
+We use Docker extensively in our development and production workflows. This [introductory guide](https://docs.docker.com/get-started/) should serve well to learn just enough to get productive on Uli 
