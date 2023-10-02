@@ -16,12 +16,12 @@ cd Uli
 the REST API server for Uli requires certain credentials to be setup in a file named `development.env`. Run `touch browser-extension/development.env` to create the file. Open the file and copy-paste the following : 
 ```bash
 NODE_ENV=development
-AWS_BUCKET_NAME=
-SERVICE_AWS_ACCESS_KEY_ID=
-SERVICE_AWS_SECRET_ACCESS_KEY=
-DB_HOST=uli_dev
-DB_USERNAME=tattle
-DB_PASSWORD=tattle_pw
+AWS_BUCKET_NAME=XXXXXXXXXXX
+SERVICE_AWS_ACCESS_KEY_ID=XXXXXXXXXX
+SERVICE_AWS_SECRET_ACCESS_KEY=XXXXXXX
+DB_HOST: db
+DB_USERNAME: tattle
+DB_PASSWORD: tattle_pw
 DB_FIELD_ENCRYPTION_KEY=very-secure-key
 ```
 The missing values can be ignored for now. You can read the credential guide to fully understand how to fill it. You can also reach out to uli_support@tattle.co.in to get some keys that will work with our sandbox environment.
