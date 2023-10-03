@@ -55,11 +55,11 @@ In a new tab, run the following commands to configure and start the `api-server`
 ### Development Server for the extension
 #### Update extension's content_security_policy
 Locate the file `manifest.json` and in the `content-security-policy` key, add `http://localhost:3000 ws://localhost` to the `connect-src` string.
-Your `content-security-policy` field should look like
+Your final `content-security-policy` field should look like
 ```bash
 "content_security_policy": {
-        "extension_pages": "default-src 'none'; connect-src https://ogbv-plugin.tattle.co.in/ https://uli-media.tattle.co.in/; font-src https://fonts.gstatic.com; object-src 'none'; script-src 'self'; style-src https://fonts.googleapis.com 'self' 'unsafe-inline'; img-src https://uli-media.tattle.co.in/; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; report-uri 'none';"
-}
+        "extension_pages": "default-src 'none'; connect-src http://localhost:3000 ws://localhost; font-src https://fonts.gstatic.com; object-src 'none'; script-src 'self'; style-src https://fonts.googleapis.com 'self' 'unsafe-inline'; img-src https://uli-media.tattle.co.in/; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; report-uri 'none';"
+},
 ``` 
 
 #### Start the development server
