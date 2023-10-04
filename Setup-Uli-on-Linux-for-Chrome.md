@@ -1,6 +1,8 @@
 # Overview
 Source code for Uli's browser extension is contained within the `browser-extension` directory. You can read our [learning guide](https://github.com/tattle-made/Uli/wiki/%5Bdraft%5D-Learning-Guide) to know more about the various components that make up the browser extension.   
 
+📺 We have a [video guide](https://www.youtube.com/watch?v=fwSnEe3-fL8) for you as well.
+
 # Prerequisites : 
 - npm : v9.6.7^
 - nodejs : v18.17.1^
