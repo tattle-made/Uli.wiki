@@ -9,9 +9,26 @@ Source code for Uli's browser extension is contained within the `browser-extensi
 - Docker: 20.10.7
 
 ## Local Development Setup
+
+### Cloning the Repository and Installation
+
 ```
 git clone https://github.com/tattle-made/Uli.git
 cd Uli
+```
+
+Clone the repository and navigate to the `browser-extension` folder.
+```sh
+git clone https://github.com/tattle-made/Uli.git
+cd Uli/browser-extension/
+```
+
+Next, install all the necessary packages in the `api-server` and `plugin` folders. 
+```sh
+cd api-server && npm install
+cd ..
+cd plugin && npm install
+cd ..
 ```
 
 ###  Add Credentials for API server
