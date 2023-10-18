@@ -24,6 +24,7 @@ Github Issue - https://github.com/tattle-made/Uli/issues/422
 The two separate options create confusion for users. This task would involve creating merging both the features, so that when you right click on a word that is automatically submitted to the server and also redacted from your browser.\
 
 GitHub Issue - https://github.com/tattle-made/Uli/issues/423
+<br>
 4. **Improve Annotation Experience**
    For every slur that contributors add, they also have the options to fill certain metadata.
 
