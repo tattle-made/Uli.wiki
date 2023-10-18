@@ -9,19 +9,19 @@ This document was created during HacktoberFest 2023. This document provides an o
 # Open Issues and Proposals
 
 ## Open  Issues
-1. Approximate Matching of Slurs\
+1. **Approximate Matching of Slurs**\
    A lot of slurs on social media are variations of other root words. For example, the word fuck is spelt fk, fcuk, fukkkkk fuccckkk. How do you take a static list of slurs and use it to detect all possible variations of that slur. We have made some exploration of this and its documented [tattle-made/Uli#110](https://github.com/tattle-made/Uli/issues/110 "Feat - Incorporate approximate slur replacement feature").\
    One could approach this using classical techniques like RegEx and levenshtein distance, use knowledge of linguistics or use machine learning. One could also evaluate solutions in terms of their requirements - can they work in a web browser or do they need a heavy server to run. As part of this task participants can choose any approach they like, make a case on why they think its useful/impactful and develop a working demonstration for it.
-2. Localize for Malayalam Language
-   The Uli website and extension can be navigated in Hindi, Tamil and English. The most up-to-date version of the website however is in English. Translate the website, the tool interface and annotation guideline to Malayalam. As part of Uli we also have created certain resources on reporting problematic content on social media platform. These resources could also be translated.
-3. Improve UX for Crowdsourcing Slurs\
+2. **Localize for Malayalam Language**\
+The Uli website and extension can be navigated in Hindi, Tamil and English. The most up-to-date version of the website however is in English. Translate the website, the tool interface and annotation guideline to Malayalam. As part of Uli we also have created certain resources on reporting problematic content on social media platform. These resources could also be translated.
+3. **Improve UX for Crowdsourcing Slurs**\
    In our latest release, we pushed a new feature. This feature allows users to crowdsource slur's and its relevant metadata using Uli.
    When you right click on a word on your browser, it shows two options:\
    <img width="400" alt="Screen Shot 2023-10-18 at 12 25 26 PM" src="https://github.com/tattle-made/Uli/assets/56875084/c8ebf93d-71bd-4280-893b-c3c420089e7c">
    1. Add Slur to Uli: Words added through this option are redacted from your local browser
    2. Crowdsource Slur Word: Words added through this option are submitted to the list of slurs on the server for anyone to see.
 The two separate options create confusion for users. This task would involve creating merging both the features, so that when you right click on a word that is automatically submitted to the server and also redacted from your browser.
-4. Improve Annotation Experience
+4. **Improve Annotation Experience**
    For every slur that contributors add, they also have the options to fill certain metadata.
 
 <img width="324" alt="Screen Shot 2023-10-18 at 12 45 24 PM" src="https://github.com/tattle-made/Uli/assets/56875084/9b7e2022-67e5-4d1c-90b8-3524956505e8">
