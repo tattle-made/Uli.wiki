@@ -4,7 +4,7 @@ The Uli project works to denormalize the violence experienced online by marginal
 Uli presents an alternative imagination for the current structure of platform moderation- Where should moderation take place? Whose values are encoded in moderation logics? The immediate intervention that Uli provides is in making the social media experience less gruelling for people belonging to marginalised communities.
 
 # Purpose of this document
-This document was created during HacktoberFest 2023. This document provides an overview of some of the needs. Some of the tasks are small, self-contained (1 point) tasks while some others are features that need some planning and design (3-5 point). As work proceeds on these higher level tasks, they will need to be scoped further.
+This document was created during HacktoberFest 2023. The tasks mentioned in the next section are a mix of easy and hard. Some of the tasks are small, self-contained tasks while some others are features that need some planning and design (3-5 point). We also have some open ended project proposal ideas which are not fully scoped out as yet but once someone shows interest in them, we can work with them to flesh out the details.
 
 # Open Issues and Proposals
 
