@@ -30,7 +30,9 @@ GitHub Issue - https://github.com/tattle-made/Uli/issues/423
 
 <img width="324" alt="Screen Shot 2023-10-18 at 12 45 24 PM" src="https://github.com/tattle-made/Uli/assets/56875084/9b7e2022-67e5-4d1c-90b8-3524956505e8">
 
-While we have a detailed annotation guideline that explains what all the fields mean, we should also make it very simple for a new user to access these guidelines, as they are annotating. The scope of this issue is to make the annotation guideline easy to understand and available within the extension itself. This is a UX research, copywriting and frontend engineering issues.
+While we have a detailed annotation guideline that explains what all the fields mean, we should also make it very simple for a new user to access these guidelines, as they are annotating. The scope of this issue is to make the annotation guideline easy to understand and available within the extension itself. This is a UX research, copywriting and frontend engineering issues.\
+Github Issue - https://github.com/tattle-made/Uli/issues/424
+<br>
 
 5. **Curate #gender-based-violence on github** : [tattle-made/Uli#280](https://github.com/tattle-made/Uli/issues/280 "Curate #gender-based-violence on github")
 
