@@ -80,3 +80,6 @@ Some other possibilities are:
 - build bots to make uli available on platforms like reddit, slack or discord.\
 - make npm and pypi packages to make uli available to developers as ready to use packages in their language of choice. \[[inspiration project](https://www.npmjs.com/package/alex "alex")]
 - bring uli to mobile. An incomplete exploration of this is documented [here](https://github.com/tattle-made/Uli/issues/255 "As a social media user, I would like to use Uli on mobile.")
+
+> [!Note]
+> Discuss this document [here](https://github.com/tattle-made/Uli/discussions/425)
