@@ -1,3 +1,7 @@
+> [!NOTE]  
+> We are participating in hacktoberfest. Please find relevant issues [here](https://github.com/tattle-made/Uli/issues?q=is%3Aissue+is%3Aopen+label%3Ahacktoberfest)  
+> We have also curated some open ended project ideas that you can find [here](https://github.com/tattle-made/Uli/wiki/Hacktoberfest-2023-Curated-Issues-and-Project-Proposals)
+
 ## **Uli** is a browser plugin.
 It helps you redact slurs and abusive content and also archive problematic content on your feed.
 This wiki will help you navigate the repository, find general information and learn operational protocol.
