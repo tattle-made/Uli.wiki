@@ -21,7 +21,9 @@ Github Issue - https://github.com/tattle-made/Uli/issues/422
    <img width="400" alt="Screen Shot 2023-10-18 at 12 25 26 PM" src="https://github.com/tattle-made/Uli/assets/56875084/c8ebf93d-71bd-4280-893b-c3c420089e7c">
    1. Add Slur to Uli: Words added through this option are redacted from your local browser
    2. Crowdsource Slur Word: Words added through this option are submitted to the list of slurs on the server for anyone to see.
-The two separate options create confusion for users. This task would involve creating merging both the features, so that when you right click on a word that is automatically submitted to the server and also redacted from your browser.
+The two separate options create confusion for users. This task would involve creating merging both the features, so that when you right click on a word that is automatically submitted to the server and also redacted from your browser.\
+
+GitHub Issue - https://github.com/tattle-made/Uli/issues/423
 4. **Improve Annotation Experience**
    For every slur that contributors add, they also have the options to fill certain metadata.
 
