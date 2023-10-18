@@ -44,25 +44,24 @@ Github Issue - https://github.com/tattle-made/Uli/issues/424
 
 ## Project Proposals
 
-1. Red Teaming ML Models against Indian language slurs:
-   The term red teaming has been used to encompass a broad range of risk
-   assessment methods for AI systems, including qualitative capability discovery,
-   stress testing of mitigations, automated red teaming using language models,
-   providing feedback on the scale of risk for a particular vulnerability, etc
+1. **Red Teaming ML Models against Indian language slurs**:  
+The term red teaming has been used to encompass a broad range of risk assessment methods for AI systems, including qualitative capability discovery, stress testing of mitigations, automated red teaming using language models, providing feedback on the scale of risk for a particular vulnerability, etc 
 
-   Given the lack of representation of Indian languages in the data as well as Trust and Safety teams in Generative AI teams, these models might be more easily abused in Indian languages. Following tasks are focused on surfacing vulnerabilities in prominent models.
-   - Red Team ChatGPT
-   - Red Team Stable Diffusion
-   - Red Team LLAMA
-   - Red Team Bloom
-   You can see this as an example of Red Teaming with the Uli Slur List:  [Tattle -](https://tattle.co.in/blog/uli-chatgpt "Tattle -")
-2. Expand the slur list using LLMs:
-   The slur list is expansive but it might not cover every possible word. Expand on the slur list using ChatGPT. This will require creative prompt engineering. One example of this task is:
+Given the lack of representation of Indian languages in the data as well as Trust and Safety teams in Generative AI teams, these models might be more easily abused in Indian languages. Following tasks are focused on surfacing vulnerabilities in prominent models.
+- Red Team ChatGPT
+- Red Team Stable Diffusion
+- Red Team LLAMA
+- Red Team Bloom
+
+You can see this as an example of Red Teaming with the Uli Slur List:  [Tattle -](https://tattle.co.in/blog/uli-chatgpt "Tattle -")
+
+2. **Expand the slur list using LLMs**:  
+The slur list is expansive but it might not cover every possible word. Expand on the slur list using ChatGPT. This will require creative prompt engineering. One example of this task is:
 
 <img width="524" alt="chatgpt" src="https://github.com/tattle-made/Uli/assets/56875084/c03730ef-1e51-4c6e-92a3-f84c7ccef36d">
 
-3. Uli Slur List Application for Tracking Online Abuse:\
-   The Uli slur list can be used to understand vitriol being targeted towards people public life. This could include for example women and LGBTQI in sports and politics. This task focuses on tracking the online abuse received women and LGBTQI by using the **slur list.**
+3. **Uli Slur List Application for Tracking Online Abuse**:\
+The Uli slur list can be used to understand vitriol being targeted towards people public life. This could include for example women and LGBTQI in sports and politics. This task focuses on tracking the online abuse received women and LGBTQI by using the **slur list.**
 
 The slur list is crowdsourced list of slur terms in Hindi, Tamil and Indian English from gender rights activists and researchers. The list can be found here: [Uli/browser-extension/plugin/scripts/slur-list.txt at main · tattle-made/Uli](https://github.com/tattle-made/Uli/blob/main/browser-extension/plugin/scripts/slur-list.txt "Uli/browser-extension/plugin/scripts/slur-list.txt at main · tattle-made/Uli")
 
@@ -72,12 +71,12 @@ To track online harassment and abuse in the given topics above, existing dataset
 
 This is a good dataset to start with - [YouTube Comments on Wrestlers Protest](https://www.kaggle.com/datasets/aatmanvaidya/youtube-comments-on-wrestlers-protest "YouTube Comments on Wrestlers Protest")
 
-4. Expand Uli to Other platforms like Discord, Reddit etc\
-   The uli browser extension is an attempt to use the slur list for moderating a user's web browsing experience. We also want to find ways to make the slur list useful in other ways.
+4. **Expand Uli to Other platforms like Discord, Reddit etc**\
+The uli browser extension is an attempt to use the slur list for moderating a user's web browsing experience. We also want to find ways to make the slur list useful in other ways.
 
-   One such attempt is this UI which makes it possible to copy-paste our slur list and add to instagram to mute slurs from a user's comment section - [Uli](https://uli.tattle.co.in/hidden-words-for-instagram/ "Uli") \[[demo\]](https://www.youtube.com/watch?v=P1PMwLWIgX0 "Adding Indian Slurs to your Instagram's list of Hidden Words")
+One such attempt is this UI which makes it possible to copy-paste our slur list and add to instagram to mute slurs from a user's comment section - [Uli](https://uli.tattle.co.in/hidden-words-for-instagram/ "Uli") \[[demo\]](https://www.youtube.com/watch?v=P1PMwLWIgX0 "Adding Indian Slurs to your Instagram's list of Hidden Words")
 
-   Some other possibilities are:
-   \- build bots to make uli available on platforms like reddit, slack or discord.\
-   \- make npm and pypi packages to make uli available to developers as ready to use packages in their language of choice. \[[inspiration project](https://www.npmjs.com/package/alex "alex")]\
-   \- bring uli to mobile. An incomplete exploration of this is documented [here](https://github.com/tattle-made/Uli/issues/255 "As a social media user, I would like to use Uli on mobile.")
+Some other possibilities are:
+- build bots to make uli available on platforms like reddit, slack or discord.\
+- make npm and pypi packages to make uli available to developers as ready to use packages in their language of choice. \[[inspiration project](https://www.npmjs.com/package/alex "alex")]
+- bring uli to mobile. An incomplete exploration of this is documented [here](https://github.com/tattle-made/Uli/issues/255 "As a social media user, I would like to use Uli on mobile.")
