@@ -32,12 +32,13 @@ GitHub Issue - https://github.com/tattle-made/Uli/issues/423
 
 While we have a detailed annotation guideline that explains what all the fields mean, we should also make it very simple for a new user to access these guidelines, as they are annotating. The scope of this issue is to make the annotation guideline easy to understand and available within the extension itself. This is a UX research, copywriting and frontend engineering issues.
 
-5. Relevant GitHub Issues
-   1. [tattle-made/Uli#280](https://github.com/tattle-made/Uli/issues/280 "Curate #gender-based-violence on github")
-   2. [tattle-made/Uli#383](https://github.com/tattle-made/Uli/issues/383 "Testing Help for e2e testing of Slur replacement on Brave and Edge ")
-   3. [tattle-made/Uli#384](https://github.com/tattle-made/Uli/issues/384 "Upgrade gatsby for `uli-website` ")
-   4. [tattle-made/Uli#409](https://github.com/tattle-made/Uli/issues/409 "Improve UI for Slur Crowdsource Feature")
-   5. [tattle-made/Uli#103](https://github.com/tattle-made/Uli/issues/103 "Make the Uli Icon colors responsive to user's theme")
+5. **Curate #gender-based-violence on github** : [tattle-made/Uli#280](https://github.com/tattle-made/Uli/issues/280 "Curate #gender-based-violence on github")
+
+6. **Automated e2e testing of browser extension on Brave and Edge** : [tattle-made/Uli#383](https://github.com/tattle-made/Uli/issues/383 "Testing Help for e2e testing of Slur replacement on Brave and Edge ")
+
+7. **Upgrade gatsby for Uli website** : [tattle-made/Uli#384](https://github.com/tattle-made/Uli/issues/384 "Upgrade gatsby for `uli-website` ")
+
+8. **Improve Visual Design for Slur Crowdsource Feature** : [tattle-made/Uli#409](https://github.com/tattle-made/Uli/issues/409 "Improve UI for Slur Crowdsource Feature")
 
 ## Project Proposals
 
