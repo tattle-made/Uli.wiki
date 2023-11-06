@@ -6,7 +6,7 @@
 - [Code of Conduct](https://github.com/tattle-made/Uli/blob/main/CODE_OF_CONDUCT.md)
 - [Internal Communications](https://github.com/tattle-made/Uli/wiki/Internal-Communications)
 - [FAQs](https://github.com/tattle-made/Uli/wiki/Frequently-Asked-Questions)
-- [Hacktoberfest 2023 Proposals](https://github.com/tattle-made/Uli/wiki/Hacktoberfest-2023-Curated-Issues-and-Project-Proposals) 
+- [Curated Issues and Proposals for beginners](https://github.com/tattle-made/Uli/wiki/Curated-Issues-and-Project-Proposals) 
 
 ## Contribution Pathways
 - [Contributing Code](https://github.com/tattle-made/Uli/wiki/Contributing-as-a-Developer)
