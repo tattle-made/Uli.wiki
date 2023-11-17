@@ -15,6 +15,7 @@
 - [Helping with QA](https://github.com/tattle-made/Uli/wiki/Helping-with-QAs)
 - [Helping with Translations](https://github.com/tattle-made/Uli/wiki/Helping-with-Translations)
 - [Sponsor Tattle](https://github.com/sponsors/tattle-made)
+- [16 Days of Activism](https://github.com/tattle-made/Uli/wiki/16-Days-of-Activism-with-Uli)
 
 ## Setup Guides
 - [Setup Uli on Windows for Chrome](https://github.com/tattle-made/Uli/wiki/Setup-Uli-on-Windows-for-Chrome)
