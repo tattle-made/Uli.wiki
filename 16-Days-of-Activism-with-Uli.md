@@ -10,7 +10,7 @@ We knew even then that we wanted to grow the slur list to include more words and
 
 We've been developing a lexicon that enables us to nuance the words in the list so that it is useful for researchers, Trust and Safety teams, and the Uli plugin. Through the 16 days of activism, we will be fleshing out the slur list alongside this lexicon.[Go to Annotation Guide](https://docs.google.com/document/d/18H4TlLFB2GXK054oMj1uXVJ2OCFW08Gi/edit?usp=sharing&ouid=100772559308834836610&rtpof=true&sd=true). A shout out to folks at Nazariya and Point of View for testing out the lexicon as we iterated over it, and for providing feedback that led to this version. And to Cheshta Arora for leading the work on it. 
 
-## Okay, But What Must I do?
+## Okay, but what must I do?
 
 TLDR: Spare 5 minutes or 5 hours (depending on what you can share) to add information about the words you know on the list, or share words that you think should be on the list.
 
