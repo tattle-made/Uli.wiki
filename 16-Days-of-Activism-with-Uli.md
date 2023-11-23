@@ -22,7 +22,11 @@ Note: Since we don't have extensive editorial resources, we are selective about 
 
 ## What happens after I drop an email?
 
-We will reach out to you with details on the 'platform' through which we are collecting contributions to the slur list. You can contribute in your own time, or join one of the four one-hour joint sessions to work on the list. We will conclude with a small (virtual) party on the 7th.  
+We will reach out to you with details on the 'platform' through which we are collecting contributions to the slur list. You can contribute in your own time, or join one of the four one-hour joint sessions to work on the list. We will conclude with a small (virtual) party on the 7th.
+
+## How to register?
+
+### For Asynchronous Contributions
 
 
 
