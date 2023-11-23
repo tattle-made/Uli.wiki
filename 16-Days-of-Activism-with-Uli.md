@@ -27,6 +27,11 @@ We will reach out to you with details on the 'platform' through which we are col
 ## How to register?
 
 ### For Asynchronous Contributions
-1. All the annotations will happen in this Google Sheet - https://docs.google.com/spreadsheets/d/17FqF4cCEqdYxKeOFyRuK5z33JTmFygFRVq_a-05oqws/edit?usp=sharing
+1. All the annotations will happen in this Google Sheet - [Click Here](https://docs.google.com/spreadsheets/d/17FqF4cCEqdYxKeOFyRuK5z33JTmFygFRVq_a-05oqws/edit?usp=sharing) 
+Click on the Google Sheet link and request for `Edit Access`.
+
+2. Access will be granted to you within 2-12 hours.
+
+3. 
 
 
