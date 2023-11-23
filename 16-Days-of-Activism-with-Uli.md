@@ -27,6 +27,6 @@ We will reach out to you with details on the 'platform' through which we are col
 ## How to register?
 
 ### For Asynchronous Contributions
-
+1. All the annotations will happen in this Google Sheet - https://docs.google.com/spreadsheets/d/17FqF4cCEqdYxKeOFyRuK5z33JTmFygFRVq_a-05oqws/edit?usp=sharing
 
 
