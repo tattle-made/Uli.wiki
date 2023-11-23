@@ -18,10 +18,9 @@ TLDR: Spare 5 minutes or 5 hours (depending on what you can share) to add inform
 
 You can contribute through two ways:
 * Synchronously, by joining any of the four one-hour sessions through the sixteen days.
-To join in one or more of the sessions, please sign up using this calendly link: 
+
 
 * Asynchronously, by adding to a google sheet whenever you have the time. 
-
 Please see detailed instructions for both methods below. 
 
 Note: Since we don't have extensive editorial resources, we are selective about whose contributions make it to the list. The basic things we are checking for are: experience in gender/digital rights or linguistic knowledge. 
@@ -29,8 +28,11 @@ Note: Since we don't have extensive editorial resources, we are selective about 
 For any questions, please email uli_support@tattle.co.in.
 
 ## For Synchronous Contributions
-After you sign up on Calendly, you will receive a calendar invite with a meeting link. Please join the meeting during the hour.
-In the hour, we will share a google sheet which will be open to all the people who have signed up. Every session will contain about 5 people. You can discuss words and interpretations with others on the call to inform your annotations. That is the primary difference between this method of contributing, and asynchronous contributions. 
+To join in one or more of the sessions, please sign up using this doodle link: 
+https://doodle.com/meeting/participate/id/e39o1y4b/vo[te](https://doodle.com/meeting/participate/id/e39o1y4b/vote)
+
+After you state your preference on the Doodle link, you will receive a calendar invite with a meeting link. Please join the meeting during the hour.
+In the hour, we will share a google sheet which will be shared with all the people who have signed up for that session. Every session will contain about 5 people. You can discuss words and interpretations with others on the call to inform your annotations. That is the primary difference between this method of contributing, and asynchronous contributions. 
 
 ## For Asynchronous Contributions
 1. Please make a copy of this google sheet. It is currently read only - [Click Here](https://docs.google.com/spreadsheets/d/18KwBCr94hAVEd1DNO71_TCTZXeVzmKxnepsJWjuTe6Y/edit?usp=sharing)  
