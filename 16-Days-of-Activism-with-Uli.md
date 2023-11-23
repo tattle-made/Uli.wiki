@@ -16,40 +16,41 @@ A shout out to folks at Nazariya and Point of View for testing out the lexicon a
 
 TLDR: Spare 5 minutes or 5 hours (depending on what you can share) to add information about the words you know on the list, or share words that you think should be on the list.
 
-If you're interested, please drop an email to uli_support@tattle.co.in.
+You can contribute through two ways:
+* Synchronously, by joining any of the four one-hour sessions through the sixteen days.
+To join in one or more of the sessions, please sign up using this calendly link: 
+
+* Asynchronously, by adding to a google sheet whenever you have the time. 
+
+Please see detailed instructions for both methods below. 
 
 Note: Since we don't have extensive editorial resources, we are selective about whose contributions make it to the list. The basic things we are checking for are: experience in gender/digital rights or linguistic knowledge. 
 
-## What happens after I drop an email?
+For any questions, please email uli_support@tattle.co.in.
 
-We will reach out to you with details on the 'platform' through which we are collecting contributions to the slur list. You can contribute in your own time, or join one of the four one-hour joint sessions to work on the list. We will conclude with a small (virtual) party on the 7th.
+## For Synchronous Contributions
+After you sign up on Calendly, you will receive a calendar invite with a meeting link. Please join the meeting during the hour.
+In the hour, we will share a google sheet which will be open to all the people who have signed up. Every session will contain about 5 people. You can discuss words and interpretations with others on the call to inform your annotations. That is the primary difference between this method of contributing, and asynchronous contributions. 
 
-## How to register?
+## For Asynchronous Contributions
+1. Please make a copy of this google sheet. It is currently read only - [Click Here](https://docs.google.com/spreadsheets/d/18KwBCr94hAVEd1DNO71_TCTZXeVzmKxnepsJWjuTe6Y/edit?usp=sharing)  
 
-### For Asynchronous Contributions
-1. All the annotations will happen in this Google Sheet - [Click Here](https://docs.google.com/spreadsheets/d/17FqF4cCEqdYxKeOFyRuK5z33JTmFygFRVq_a-05oqws/edit?usp=sharing)  
-Click on the Google Sheet link and request for `Edit Access`.  
-<img src="https://github.com/tattle-made/Uli/assets/56875084/211cfea9-3c8e-4554-8519-27a49f2e45f5" alt="1" width="600" height="350"/>
-
-2. Access will be granted to you within 2-12 hours.
-
-3. Once you get access to the sheet, make sure you duplicate the sheet and make edits in the duplicated sheet. To duplicate the sheet, you will have to make a copy of your own. Navigate to - `File -> Make a Copy`. Click on `Make a Copy`.  
-
+To duplicate the sheet, navigate to - `File -> Make a Copy`. Click on `Make a Copy`.  
 <img src="https://github.com/tattle-made/Uli/assets/56875084/6f787441-3666-400e-ab68-a7d69b22478e" alt="1" width="800" height="550"/>
 
-4. Once you make a copy of the sheet. You will be re-directed to a new sheet, which is essentially a duplicate of the original sheet.
+2. Once you make a copy of the sheet. You will be re-directed to a new sheet, which is essentially a duplicate of the original sheet.
 
-5. Now you can start making edits in the `Copy Sheet`. You can rename the New Sheet as per your convenience.  
+3. Now you can start making edits in the `Copy Sheet`. You can rename the New Sheet as per your convenience.  
 
 ![3](https://github.com/tattle-made/Uli/assets/56875084/bc4e1ab2-21df-4706-9f7e-eddba71f02f1)
 
-6. Instead of `Annotator Name` in the first row - please add your name.
+4. Instead of `Annotator Name` in the first row - please add your name.
 
-7. Once you have annotated the slurs. Share the google sheet with `tattlecivictech@gmail.com`.  
+5. Once you have annotated the slurs. Share the google sheet with `tattlecivictech@gmail.com`.  
 
 <img src="https://github.com/tattle-made/Uli/assets/56875084/f4eb1865-e918-4492-86f0-7d918894465c" alt="1" width="800" height="550"/>
 
-8. If you don't receive an email from us acknowledging your contribution please reach out to `uli_support@tattle.co.in`.
+6. If you don't receive an email from us acknowledging your contribution, within 24 hours, please reach out to `uli_support@tattle.co.in`.
 
 
 
