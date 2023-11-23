@@ -27,11 +27,29 @@ We will reach out to you with details on the 'platform' through which we are col
 ## How to register?
 
 ### For Asynchronous Contributions
-1. All the annotations will happen in this Google Sheet - [Click Here](https://docs.google.com/spreadsheets/d/17FqF4cCEqdYxKeOFyRuK5z33JTmFygFRVq_a-05oqws/edit?usp=sharing) 
-Click on the Google Sheet link and request for `Edit Access`.
+1. All the annotations will happen in this Google Sheet - [Click Here](https://docs.google.com/spreadsheets/d/17FqF4cCEqdYxKeOFyRuK5z33JTmFygFRVq_a-05oqws/edit?usp=sharing)  
+Click on the Google Sheet link and request for `Edit Access`.  
+<img src="https://github.com/tattle-made/Uli/assets/56875084/211cfea9-3c8e-4554-8519-27a49f2e45f5" alt="1" width="600" height="350"/>
 
 2. Access will be granted to you within 2-12 hours.
 
-3. 
+3. Once you get access to the sheet, make sure you duplicate the sheet and make edits in the duplicated sheet. To duplicate the sheet, you will have to make a copy of your own. Navigate to - `File -> Make a Copy`. Click on `Make a Copy`.  
+
+<img src="https://github.com/tattle-made/Uli/assets/56875084/6f787441-3666-400e-ab68-a7d69b22478e" alt="1" width="800" height="550"/>
+
+4. Once you make a copy of the sheet. You will be re-directed to a new sheet, which is essentially a duplicate of the original sheet.
+
+5. Now you can start making edits in the `Copy Sheet`. You can rename the New Sheet as per your convenience.  
+
+![3](https://github.com/tattle-made/Uli/assets/56875084/bc4e1ab2-21df-4706-9f7e-eddba71f02f1)
+
+6. Instead of `Annotator Name` in the first row - please add your name.
+
+7. Once you have annotated the slurs. Share the google sheet with `tattlecivictech@gmail.com`.  
+
+<img src="https://github.com/tattle-made/Uli/assets/56875084/f4eb1865-e918-4492-86f0-7d918894465c" alt="1" width="800" height="550"/>
+
+8. If you don't receive an email from us acknowledging your contribution please reach out to `uli_support@tattle.co.in`.
+
 
 
