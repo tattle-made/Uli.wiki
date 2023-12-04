@@ -28,8 +28,8 @@ Note: Since we don't have extensive editorial resources, we are selective about 
 For any questions, please email uli_support@tattle.co.in.
 
 ## For Synchronous Contributions
-To join in one or more of the sessions, please sign up using this doodle link: 
-[https://doodle.com/meeting/participate/id/e39o1y4b/vote](https://doodle.com/meeting/participate/id/e39o1y4b/vote)
+To join in one or more of the sessions, please sign up using this google form (we replaced the doodle link): 
+[https://forms.gle/6cKzWBGmMnbcMEWT8](https://forms.gle/6cKzWBGmMnbcMEWT8)
 
 After you state your preference on the Doodle link, you will receive a calendar invite with a meeting link. Please join the meeting during the hour.
 In the hour, we will share a google sheet which will be shared with all the people who have signed up for that session. Every session will contain about 5 people. You can discuss words and interpretations with others on the call to inform your annotations. That is the primary difference between this method of contributing, and asynchronous contributions. 
