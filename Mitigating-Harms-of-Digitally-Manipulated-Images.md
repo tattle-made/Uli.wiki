@@ -20,11 +20,26 @@ DMI detection, documentation and identification can benefit from metadata labels
 
 We tried to come up with a schema that could account for changes in the future. For instance, one could have a metadata field to mark if there is a forgery in an image. One could imagine a scenario where this forgery was detected by a certain algorithm and not a human. In this case, we felt that our metadata schema needed to consider fields that could help capture this. A possible schema for this could have been:
 
-''' paste_schema_here '''
+```
+identified by
+	human
+		ID
+	machine
+		technique_name
+		url
+		sha
+		confidence_score
+```
 
 We reviewed ML, image forensics and Social Science papers on relevant topics and made an incomplete list of useful metadata. Some of them are:
 
-''' paste_metadata_here '''
+```
+authoritative event description(s)
+source
+forgery_technique
+domain
+	political, health etc
+```
 
 We did a preliminary literature review on datasets containing forged images. We found some technical metadata fields from the literature - forgery category (real/fake), bounding box, segmentation mask, forgery boundary, facial landmarks. Some other fields that could be are gender, age, skin colour, face occlusion, background scenery in the image.
 
