@@ -16,7 +16,7 @@
 - [Helping with Translations](https://github.com/tattle-made/Uli/wiki/Helping-with-Translations)
 - [Sponsor Tattle](https://github.com/sponsors/tattle-made)
 - [16 Days of Activism](https://github.com/tattle-made/Uli/wiki/16-Days-of-Activism-with-Uli)
-- [Mitigating Harms of Digitally Manipulated Images](https://github.com/tattle-made/Uli/wiki/Mitigating-Harms-of-Digitally-Manipulated-Images)
+- [Mitigating Harms of Digitally Manipulated Images](https://github.com/tattle-made/Uli/wiki/Mitigating-Harms-of-Digitally-Manipulated-Media)
 
 ## Setup Guides
 - [Setup Uli on Windows for Chrome](https://github.com/tattle-made/Uli/wiki/Setup-Uli-on-Windows-for-Chrome)
