@@ -10,7 +10,7 @@ Through the week long sprint, we identified different points/areas of interventi
 
 ### Taxonomy
 * Characterization of properties/features of DMM in terms of its domain and the manipulation technique used to forge them; evaluating what kind of secondary analysis can be done from this information (like potential impact)
-* Following the Donovan continuum of shallo/cheapfake → deepfake
+* Following the Donovan continuum of shallow/cheapfake → deepfake
 * The importance of images in an increasingly non-text world and how this impacts the flow of information
 * Quantify deep fakes vs cheap fakes
 * Different kinds of images - memes vs non-humour
