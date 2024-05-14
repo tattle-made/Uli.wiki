@@ -56,11 +56,23 @@ In a new tab, run the following commands to configure and start the `api-server`
 #### Update extension's content_security_policy
 Locate the file `manifest.firefox.json` and in the `content-security-policy` key, add `http://localhost:3000 ws://localhost` to the `connect-src` string.
 Your `content-security-policy` field should look like
-```bash
+```json
 "content_security_policy": {
         "extension_pages": "default-src 'none'; connect-src http://localhost:3000 ws://localhost https://ogbv-plugin.tattle.co.in/ https://uli-media.tattle.co.in/; font-src https://fonts.gstatic.com; object-src 'none'; script-src 'self'; style-src https://fonts.googleapis.com 'self' 'unsafe-inline'; img-src https://uli-media.tattle.co.in/; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; report-uri 'none';"
 }
 ``` 
+#### Edit permissions to allow adding a slur to the crowdsource feature by right-clicking
+Add `http://localhost/*` to the `permissions` key in the manifest. The update permissions should look like this
+```json
+    "permissions": [
+        "storage",
+        "webRequest",
+        "contextMenus",
+        "https://ogbv-plugin.tattle.co.in/*",
+        "http://localhost/*"
+    ],
+```
+
 
 #### Start the development server
 Run `npm run dev:firefox`. This should create a directory named `dist` in the `browser-extension/plugin` directory. The `dist` directory should now have the following structure. 
