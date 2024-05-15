@@ -37,9 +37,9 @@ NODE_ENV=development
 AWS_BUCKET_NAME=XXXXXXXXXXX
 SERVICE_AWS_ACCESS_KEY_ID=XXXXXXXXXX
 SERVICE_AWS_SECRET_ACCESS_KEY=XXXXXXX
-DB_HOST: db
-DB_USERNAME: tattle
-DB_PASSWORD: tattle_pw
+DB_HOST=db
+DB_USERNAME=tattle
+DB_PASSWORD=tattle_pw
 DB_FIELD_ENCRYPTION_KEY=very-secure-key
 ```
 2. Change the control characters of `entrypoint.sh` file.
