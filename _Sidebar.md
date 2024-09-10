@@ -30,3 +30,4 @@
   
 ## Learning
 - [Learning Guide for Uli's tech](https://github.com/tattle-made/Uli/wiki/Uli-Learning-Guide)
+- [Show Slur Metadata Feature](https://github.com/tattle-made/Uli/wiki/Show-Slur-Metadata-Feature)
