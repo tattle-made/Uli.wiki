@@ -88,6 +88,8 @@ This code efficiently modifies the webpage content, injecting icons and metadata
 
 ### **Running Tests for  for `Enable Slur Metadata` functions**
 
-\> cd browser-extension/plugin
+```
+cd browser-extension/plugin
+npm run test:api \-t 'enable'
 
-\> npm run test:api \-t 'enable'
+```
