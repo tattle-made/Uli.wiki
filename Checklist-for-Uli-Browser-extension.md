@@ -1,6 +1,6 @@
 
 <!-- TOC start -->
-
+## Table of Contents 
 - [1. Open service worker console](#1-open-service-worker-console)
 - [2. Check DOM features](#2-check-dom-features)
 - [3. Test Personal Slur list](#3-test-personal-slur-list)
