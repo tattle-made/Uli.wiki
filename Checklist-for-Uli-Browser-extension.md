@@ -17,7 +17,7 @@
 The following tests will be performed on the ULI browser extension after loading it in Chrome and Firefox browsers.
 
 
-The prerequisite for the following testing is that the uli-community server is up and running.
+- [ ] The prerequisite for the following testing is that the uli-community server is up and running.
 
 
 The following tests are for the development bundle of the extension.
