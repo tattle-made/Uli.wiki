@@ -80,7 +80,7 @@ All the instances of the word "crazy" should be highlighted and hovering on each
 **Steps:**
 
 1. To open the personal slur list, open the extension popup and on the "Preferences" tab, click on the "Add to your personal block list" button. 
-2. Try adding some words to the personal slur list. Save the list and then enable the slur-replacement feature as shown in the previous steps. Test for the added words if the slur-replacement feature is working or not.
+2. Try adding some words to the personal slur list, for example, try adding the words dumb, idiot, bitter, and more. Save the list and enable the slur-replacement feature as shown in the previous steps. Test for the added words to see if the slur-replacement feature is working or not.
 3. Close the extension and open it again. Go to the personalized slur list to see if the previously added words still exist or not. If everything works as expected, the previously added words should persist.
 
 
@@ -112,7 +112,7 @@ This step requires an account in the uli-community (here, it means in the local 
 
 **Steps:**
 
-- In "My Contributions", try to add new contributions, edit previous contributions and check if everything is updating correctly or not.
+- In "My Contributions", try to add new contributions, for example, try adding the words with metadata: "idiot", "dumb", "bitter", etc. Then, edit previous contributions and check if everything is updating correctly or not.
 
 
 ## 6. Test Case: Test Syncing Data Functionality
