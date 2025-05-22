@@ -51,17 +51,15 @@ For example, the word "crazy" is present in the seeding script for both tables, 
 
 In case, if new changes were made in the functionalities of these features (for example any style-related change or DOM-related change), please test these features on multiple different websites. Some of the links for the testing are:
 
+* https://www.reddit.com/r/EnglishLearning/comments/179zoxf/strongest_curses_swear_words_and_phrases/
+* https://www.reddit.com/r/TwoXIndia/comments/12eq26b/girls_what_are_really_bad_slurs_names_that_your/
+* https://www.reddit.com/r/india/comments/5lim6o/dear_india_whats_your_favorite_insultabuse_phrase/
+* https://www.reddit.com/r/india/comments/iis87h/what_are_some_indian_swear_words/
+* https://www.instagram.com/p/CPaEJHHt6XA/
+* https://x.com/KapilMishra_IND/status/1514915548001636353 AND https://www.theguardian.com/world/2015/may/26/french-journalist-poses-muslim-convert-isis-anna-erelle
+* https://en.wikipedia.org/wiki/Hindustani_profanity AND https://www.reddit.com/r/DHHMemes/comments/1e7oc6q/madarchod/
+* https://www.instagram.com/sammyjames7/reel/CloP2PCJt3X/
 
-```
-https://www.reddit.com/r/EnglishLearning/comments/179zoxf/strongest_curses_swear_words_and_phrases/
-https://www.reddit.com/r/TwoXIndia/comments/12eq26b/girls_what_are_really_bad_slurs_names_that_your/
-https://www.reddit.com/r/india/comments/5lim6o/dear_india_whats_your_favorite_insultabuse_phrase/
-https://www.reddit.com/r/india/comments/iis87h/what_are_some_indian_swear_words/
-https://www.instagram.com/p/CPaEJHHt6XA/
-https://x.com/KapilMishra_IND/status/1514915548001636353 AND https://www.theguardian.com/world/2015/may/26/french-journalist-poses-muslim-convert-isis-anna-erelle
-https://en.wikipedia.org/wiki/Hindustani_profanity AND https://www.reddit.com/r/DHHMemes/comments/1e7oc6q/madarchod/
-https://www.instagram.com/sammyjames7/reel/CloP2PCJt3X/
-```
 Apart from these URLs, testing on different websites can also be done. A new common word can also be added to the database locally to make the testing easier.
 
 
