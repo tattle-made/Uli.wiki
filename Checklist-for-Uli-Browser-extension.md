@@ -59,6 +59,12 @@ In case, if new changes were made in the functionalities of these features (for 
 * https://x.com/KapilMishra_IND/status/1514915548001636353 AND https://www.theguardian.com/world/2015/may/26/french-journalist-poses-muslim-convert-isis-anna-erelle
 * https://en.wikipedia.org/wiki/Hindustani_profanity AND https://www.reddit.com/r/DHHMemes/comments/1e7oc6q/madarchod/
 * https://www.instagram.com/sammyjames7/reel/CloP2PCJt3X/
+* https://restofworld.org/2021/3-minutes-with-ashwini-asokan-%F0%9F%87%AE%F0%9F%87%B3/
+* https://www.youtube.com/watch?v=ipbfrPZd-x4
+* https://www.reddit.com/r/TrueOffMyChest/comments/xdtia3/today_i_found_out_that_im_weird_and_ugly/
+* https://www.bbc.co.uk/programmes/b00730qz
+* https://www.bbc.com/news/articles/c8xqyrlpnl4o
+* 
 
 Apart from these URLs, testing on different websites can also be done. A new common word can also be added to the database locally to make the testing easier.
 
