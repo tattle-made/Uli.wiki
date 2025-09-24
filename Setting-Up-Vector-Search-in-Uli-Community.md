@@ -19,12 +19,16 @@ Scripts.ExtractCrowdsourcedSlurEmbedding.enqueue_unprocessed_texts_batch()
 ```
 - What it does: queries `crowdsourced_slurs` left-joined with `text_vec_store_vyakyarth` tables to find items without embeddings (deduped by lowercased trimmed label). It enqueues batches (size 128) to Oban queue `:text_index`.
 
-4. Cluster the stored embeddings: 
+3. Cluster the stored embeddings: 
 Run in IEx:
 ```elixir
 Scripts.ClusterTextVecStore.run()
 ```
 - What it does: cluster's all the slur's into unique cluster's. This is helpful to find what type of slurs are similar to each other. 
+
+Vector Search is now setup and from the UI you can start using it now.
+
+---
 
 ## Available scripts and what they do
 - `Scripts.SeedCrowdsourcedSlurData210525.run()`
