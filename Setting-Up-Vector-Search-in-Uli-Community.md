@@ -1,5 +1,8 @@
 Notes on Python and Elixir (Phoenix) integration, scripts, and how to setup vector search end-to-end.
 
+> [!IMPORTANT]  
+> Please make sure the PR that does the python setup https://github.com/tattle-made/Uli/pull/812 in the Dockerfile is merged before following the instructions below
+
 ## How Python is set up and how it communicates with Elixir Phoenix
 - **Python location**: Python code lives in `lib/python/` with modules like `text_vec.py`, `video_vec.py`, and `clustering.py`. A project-local virtualenv is created by the build using `uv` - [see more here](https://github.com/tattle-made/Uli/tree/main/uli-community#setup-python-and-install-relevant-dependencies).
 - **Interop library**: We are using the `Export` library (which wraps `ErlPort`) to start a Python interpreter and call Python functions from Elixir.
