@@ -32,3 +32,4 @@
 - [Learning Guide for Uli's tech](https://github.com/tattle-made/Uli/wiki/Uli-Learning-Guide)
 - [Show Slur Metadata Feature](https://github.com/tattle-made/Uli/wiki/Show-Slur-Metadata-Feature)
 - [Error documentation while setup](https://github.com/tattle-made/Uli/wiki/Error-documentation-while-setup)
+- [Setting Up Vector Search in Uli Community](https://github.com/tattle-made/Uli/wiki/Setting-Up-Vector-Search-in-Uli-Community)
